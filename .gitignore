@@ -1,0 +1,8 @@
+out/
+node_modules/
+*.vsix
+.vscode-test/
+.vscode-test-web/
+*.log
+.DS_Store
+coverage/

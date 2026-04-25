@@ -1,0 +1,61 @@
+{
+  "name": "vector",
+  "displayName": "Vector",
+  "description": "Epidemiology for community idea mobilization in VS Code",
+  "version": "0.1.0",
+  "publisher": "mojomast",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Other",
+    "Visualization"
+  ],
+  "activationEvents": [
+    "onCommand:vector.openDashboard",
+    "onCommand:vector.importData",
+    "onCommand:vector.addSampleData",
+    "onCommand:vector.generateReport",
+    "onCommand:vector.clearData"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "vector.openDashboard",
+        "title": "Vector: Open Mobilization Dashboard"
+      },
+      {
+        "command": "vector.importData",
+        "title": "Vector: Import Mobilization Data"
+      },
+      {
+        "command": "vector.addSampleData",
+        "title": "Vector: Add Sample Data"
+      },
+      {
+        "command": "vector.generateReport",
+        "title": "Vector: Generate Mobilization Report"
+      },
+      {
+        "command": "vector.clearData",
+        "title": "Vector: Clear Stored Data"
+      }
+    ]
+  },
+  "scripts": {
+    "compile": "tsc -p ./",
+    "lint": "tsc --noEmit -p ./",
+    "check": "npm run lint",
+    "pretest": "npm run compile",
+    "test": "node ./out/test/runTest.js"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.85.0",
+    "@types/node": "^20.0.0",
+    "@types/mocha": "^10.0.0",
+    "mocha": "^10.0.0",
+    "@vscode/test-electron": "^2.3.0",
+    "typescript": "^5.3.0"
+  }
+}
